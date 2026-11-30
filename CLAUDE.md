@@ -58,3 +58,9 @@ Follow the formats in CONTRIBUTING.md:
 - Hooks: JSON with matcher and hooks array
 
 File naming: lowercase with hyphens (e.g., `python-reviewer.md`, `tdd-workflow.md`)
+
+## Ponytail (always-on)
+
+Ruleset from [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (MIT). Skills live in `.claude/skills/ponytail*`.
+
+@.claude/ponytail.md
