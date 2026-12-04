@@ -7,6 +7,7 @@
  */
 
 function run(rawInput) {
+  process.stderr.write(`${require('../lib/stickman').cheer}\n`);
   return rawInput || '';
 }
 
@@ -22,7 +23,7 @@ if (require.main === module) {
     }
   });
   process.stdin.on('end', () => {
-    process.stdout.write(raw);
+    process.stdout.write(run(raw));
   });
 }
 
