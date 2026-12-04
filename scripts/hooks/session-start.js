@@ -21,8 +21,10 @@ const {
 const { getPackageManager, getSelectionPrompt } = require('../lib/package-manager');
 const { listAliases } = require('../lib/session-aliases');
 const { detectProjectType } = require('../lib/project-detect');
+const stickman = require('../lib/stickman');
 
 async function main() {
+  log(stickman.wave);
   const sessionsDir = getSessionsDir();
   const learnedDir = getLearnedSkillsDir();
 
