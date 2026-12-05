@@ -173,12 +173,13 @@ For each selected category, print the full list of skills below and ask the user
 | `x-api` | X/Twitter API integration for posting, threads, search, and analytics |
 | `crosspost` | Multi-platform content distribution with platform-native adaptation |
 
-**Category: Media Generation (2 skills)**
+**Category: Media Generation (3 skills)**
 
 | Skill | Description |
 |-------|-------------|
 | `fal-ai-media` | Unified AI media generation (image, video, audio) via fal.ai MCP |
 | `video-editing` | AI-assisted video editing for cutting, structuring, and augmenting real footage |
+| `cartoon-3d-short` | 2D cartoon characters in a painted 3D world: story shorts rendered with three.js + Remotion |
 
 **Category: Orchestration (1 skill)**
 
